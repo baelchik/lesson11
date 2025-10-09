@@ -1,0 +1,77 @@
+.cart{
+/* border: 1px solid black; */
+width: 30px;
+position: relative;
+margin-top: 20px;
+}
+.cart i{
+    font-size: 30px;
+    color: black;
+}
+
+.cart span{
+    display: inline-block;
+    padding: 5px 15px;
+    background-color: palevioletred;
+    color: white;
+    border-radius: 50px;
+    text-align: center;
+    font-size: 14px;
+    position: absolute;
+    right: -26px;
+    top: -14px;
+
+}
+
+.pizza{
+width: 200px;
+}
+.pizza img{
+    width: 200px;
+    position: relative;
+    top: 0;
+    transition: top ease 0.3s;
+}
+.pizza img:hover{
+    top: 5px;
+    transition: top ease 0.3s;
+}
+
+ header {
+background-color: black;
+height: 100px;
+line-height: 100px;
+position: sticky;
+top: 0;
+z-index: 10;  
+}
+header a{
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+}
+body{
+    height: 4000px;
+}
+.karta{
+    width: 160px;
+    height: 260px;
+    border-radius: 10px;
+    border: 1px solid black;
+    transform: rotate(5deg);
+    background-color: aquamarine;
+}
+footer{
+height: 50px;
+background-color: black;
+position: fixed;
+bottom: 0;
+width: 100%;
+}
+footer button{
+    background-color: white;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+}
